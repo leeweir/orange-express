@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#ff8218" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2295%22%20height%3D%2295%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cpath%20d%3D%22M52%2024Q62%200%2089%209Q80%2029%2052%2024%22%20fill%3D%22%2318aa75%22%2F%3E%3Cpath%20d%3D%22M49%2024Q46%208%2025%2011Q31%2024%2049%2024%22%20fill%3D%22%237abb42%22%2F%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2259%22%20rx%3D%2239%22%20ry%3D%2235%22%20fill%3D%22%23ff8b19%22%2F%3E%3Cellipse%20cx%3D%2237%22%20cy%3D%2258%22%20rx%3D%223.6%22%20ry%3D%225.3%22%20fill%3D%22%23193848%22%2F%3E%3Cellipse%20cx%3D%2263%22%20cy%3D%2258%22%20rx%3D%223.6%22%20ry%3D%225.3%22%20fill%3D%22%23193848%22%2F%3E%3Cpath%20d%3D%22M43%2067Q50%2075%2057%2067%22%20fill%3D%22none%22%20stroke%3D%22%23193848%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E"
+    />
+    <title>橘子快送 · 海风市骑手日记</title>
+    <meta
+      name="description"
+      content="在海风市骑上小电驴，穿过街巷送外卖。规划拼单、雨天护汤、上楼送餐，或接手酒店的送餐机器人。支持手机触屏和电脑键盘。"
+    />
+    <script id="pageviews">
+      if (
+        location.origin === 'https://leeweir.github.io' &&
+        ['/orange-express/', '/orange-express/index.html'].includes(location.pathname) &&
+        !new URLSearchParams(location.search).has('qa')
+      ) {
+        const tracker = document.createElement('script')
+        tracker.async = true
+        tracker.src = 'https://cloud.umami.is/script.js'
+        tracker.dataset.websiteId = 'b72a1b50-0b5a-4d61-a9f5-d3878d826048'
+        tracker.dataset.domains = 'leeweir.github.io'
+        tracker.dataset.tag = 'orange-express'
+        tracker.dataset.excludeSearch = 'true'
+        tracker.dataset.excludeHash = 'true'
+        document.head.append(tracker)
+      }
+    </script>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #8fd4f6;
+      }
+      #world {
+        display: block;
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+      }
+      #splash {
+        position: fixed;
+        inset: 0;
+        z-index: 50;
+        background: #fff8e8;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        color: #183b4b;
+        font-family: system-ui, sans-serif;
+        transition:
+          opacity 0.22s,
+          visibility 0.22s;
+      }
+      #splash.ready {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+      #splash h1 {
+        margin: 20px 0 0;
+        font-size: 32px;
+        font-weight: 950;
+        letter-spacing: 1px;
+      }
+      #splash p {
+        font-size: 14px;
+        color: #6e7d80;
+        padding: 0 15px;
+        text-align: center;
+      }
+      #splash svg {
+        animation: breathe 1.16s ease infinite alternate;
+      }
+      @keyframes breathe {
+        to {
+          transform: rotate(8deg) translateY(-6px);
+        }
+      }
+      #splash button {
+        color: white;
+        background: #ee7227;
+        padding: 10px 22px;
+        border-radius: 24px;
+      }
+    </style>
+    <script type="module" crossorigin src="./assets/index-smewez4-.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-WvALzVYV.css">
+  </head>
+  <body>
+    <div id="splash">
+      <svg width="95" height="95" viewBox="0 0 100 100">
+        <path d="M52 24Q62 0 89 9Q80 29 52 24" fill="#18aa75" />
+        <path d="M49 24Q46 8 25 11Q31 24 49 24" fill="#7abb42" />
+        <ellipse cx="50" cy="59" rx="39" ry="35" fill="#ff8b19" />
+        <ellipse cx="37" cy="58" rx="3.6" ry="5.3" fill="#193848" />
+        <ellipse cx="63" cy="58" rx="3.6" ry="5.3" fill="#193848" />
+        <path d="M43 67Q50 75 57 67" fill="none" stroke="#193848" stroke-width="4" stroke-linecap="round" />
+      </svg>
+      <h1>橘子快送</h1>
+      <p>正在准备餐箱和街道…</p>
+    </div>
+    <canvas id="world" aria-label="海风市 3D 骑行场景"></canvas>
+    <div id="hud"></div>
+    <div id="overlay"></div>
+  </body>
+</html>
